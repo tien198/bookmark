@@ -1,0 +1,14 @@
+/* Áp dụng margin-top 1.5rem cho mọi phần tử, trừ phần tử đầu tiên trong body */
+body > * + * {
+  margin-top: 1.5rem;
+}
+
+DT{
+    margin-left: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
